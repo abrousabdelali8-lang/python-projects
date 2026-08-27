@@ -1,0 +1,8 @@
+=== word frequency report ===
+total words:7
+
+'python': 2 times
+'is': 2 times
+'easy': 1 times
+'and': 1 times
+'powerful': 1 times

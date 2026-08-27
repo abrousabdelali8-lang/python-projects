@@ -1,0 +1,6 @@
+10
+25
+hello
+15 
+invalid
+50
